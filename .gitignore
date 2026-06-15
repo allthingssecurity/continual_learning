@@ -1,0 +1,19 @@
+# envs / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# external repo (cloned during setup)
+nanoGPT/
+
+# downloaded data / weights / model caches
+data/
+*.bin
+*.pkl
+omniglot-py/
+~/.cache/
+
+# misc
+.DS_Store
+*.log
